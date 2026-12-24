@@ -1,0 +1,12 @@
+[
+  { "en": "translation memory", "zh": "翻译记忆库", "note": "CAT 工具中存储历史译文的数据库" },
+  { "en": "terminology", "zh": "术语", "note": "特定领域中具有明确含义的专业词汇" },
+  { "en": "glossary", "zh": "术语表", "note": "术语及其对应译法的对照表" },
+  { "en": "machine translation", "zh": "机器翻译", "note": "利用计算机自动将一种语言翻译成另一种语言" },
+  { "en": "CAT tool", "zh": "计算机辅助翻译工具", "note": "Computer-Assisted Translation 工具" },
+  { "en": "segment", "zh": "句段", "note": "翻译时被切分的最小文本单位" },
+  { "en": "concordance", "zh": "术语检索", "note": "在记忆库中检索某词历史译文的功能" },
+  { "en": "post-editing", "zh": "译后编辑", "note": "对机器翻译结果进行人工修改润色" },
+  { "en": "source text", "zh": "原文", "note": "待翻译的源语文本" },
+  { "en": "target text", "zh": "译文", "note": "翻译完成后的目标语文本" }
+]
